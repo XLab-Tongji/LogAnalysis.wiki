@@ -8,4 +8,5 @@
 * [Detailed Design](https://github.com/XLab-Tongji/LogAnalysis/wiki/Detailed-Design)
 
 ### Technical Documentation
+* [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/wiki/Log-Structure)
 
