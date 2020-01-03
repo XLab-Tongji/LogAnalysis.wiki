@@ -1,12 +1,12 @@
 ### Getting Started
-* [README](https://github.com/XLab-Tongji/LogAnalysis/wiki/README)
+* [README](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/README.md)
 
 ### Project Documentation
-* [Requirements Specification](https://github.com/XLab-Tongji/LogAnalysis/wiki/Requirements-Specification)
-* [Requirements Analysis Specification](https://github.com/XLab-Tongji/LogAnalysis/wiki/Requirements-Analysis-Specification)
-* [High Level Design](https://github.com/XLab-Tongji/LogAnalysis/wiki/High-Level-Design)
+* [Requirements Specification](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Requirements-Specification.md)
+* [Requirements Analysis Specification](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Requirements-Analysis-Specification.md)
+* [High Level Design](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/High-Level-Design.md)
 * [Detailed Design](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Detailed-Design.md)
 
 ### Technical Documentation
-* [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/wiki/Log-Structure)
+* [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Log%20Structure.md)
 
