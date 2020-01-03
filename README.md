@@ -16,12 +16,17 @@
 * pytorch==1.2.0
 
 #### 2.2 获取项目
+git@github.com:XLab-Tongji/LogAnalysis.git
 
 #### 2.3 导入项目
-
-#### 2.4 构建项目
+Open folder "LogAnalysis" with your IDE
 
 ### 3. 项目运行方法
+##### 3.1 后端运行
+cd {project folder}/SE
+python app.py
+
+##### 3.2 前端运行
 
 ### 4. 项目基本功能
 
