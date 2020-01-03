@@ -13,3 +13,4 @@
 * [FT-tree](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Fttree.md)
 * [Workflow](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Workflow.md)
 * [Sequence](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Sequence.md)
+* [Drain](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Drain.md)
