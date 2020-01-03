@@ -9,4 +9,5 @@
 
 ### Technical Documentation
 * [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Log%20Structure.md)
+* [Louvain Algorithm](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Louvain-Algorithm.md)
 
