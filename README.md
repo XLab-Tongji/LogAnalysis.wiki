@@ -23,11 +23,16 @@ Open folder "LogAnalysis" with your IDE
 
 ### 3. 项目运行方法
 ##### 3.1 后端运行
-cd {project folder}/SE
-python app.py
+* cd {project folder}/SE
+* python app.py
 
 ##### 3.2 前端运行
 
 ### 4. 项目基本功能
+* 日志清洗
+* 日志聚类
+* 基于log key的异常日志检测
+* 基于log value的异常日志检测
+* 基于workflow的异常日志定位
 
 ### 5. 代码结构说明
