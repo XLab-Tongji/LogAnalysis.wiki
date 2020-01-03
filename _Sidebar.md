@@ -8,6 +8,7 @@
 * [Detailed Design](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Detailed-Design.md)
 
 ### Technical Documentation
-* [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Log%20Structure.md)
+* [Log Structure](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Log-Structure.md)
 * [Louvain Algorithm](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Louvain-Algorithm.md)
-
+* [FT-tree](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Fttree.md)
+* [Workflow](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Workflow.md)
