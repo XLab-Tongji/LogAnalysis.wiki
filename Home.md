@@ -12,3 +12,4 @@
 * [Louvain Algorithm](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Louvain-Algorithm.md)
 * [FT-tree](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Fttree.md)
 * [Workflow](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Workflow.md)
+* [Sequence](https://github.com/XLab-Tongji/LogAnalysis/blob/master/Docs/Sequence.md)
